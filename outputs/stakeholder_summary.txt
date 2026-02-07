@@ -1,0 +1,37 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║          DATA MIGRATION - EXECUTIVE SUMMARY                                  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+MIGRATION READINESS
+================================================================================
+✓ READY FOR MIGRATION
+  93% of mappings are high-confidence and ready to proceed
+
+KEY RISKS IDENTIFIED
+================================================================================
+• customer_name → client_full_name
+  Confidence: 0.88 | Risk: high
+• state_code → state
+  Confidence: 0.88 | Risk: high
+• country_name → country
+  Confidence: 0.88 | Risk: high
+• customer_status → account_status
+  Confidence: 0.85 | Risk: high
+• order_status → status
+  Confidence: 0.83 | Risk: high
+  ... and 3 more high-risk mappings
+
+DATA QUALITY VALIDATION
+================================================================================
+⚠ CRITICAL ISSUES FOUND
+  Total checks: 68
+  Passed: 66
+  Failed: 2
+
+RECOMMENDATIONS
+================================================================================
+~ Review required before proceeding:
+  • Address 8 high-risk mappings
+  • Resolve validation issues
+
+================================================================================

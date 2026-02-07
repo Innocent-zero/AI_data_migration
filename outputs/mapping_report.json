@@ -1,0 +1,1741 @@
+{
+  "mappings": [
+    {
+      "source_table": "customers",
+      "source_column": "customer_since",
+      "target_table": "clients",
+      "target_column": "registration_date",
+      "confidence": 0.9949999999999999,
+      "rank": 1,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.4666666666666666,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.5233333333333334,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.0,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 1.0,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.4666666666666666,
+          "boost": 0.18,
+          "new_score": 0.6466666666666666,
+          "reasons": [
+            "source_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "purchase_date",
+          "confidence": 0.39999999999999997,
+          "reason": "Posterior: 0.400"
+        },
+        {
+          "column": "postal_code",
+          "confidence": 0.39999999999999997,
+          "reason": "Posterior: 0.400"
+        },
+        {
+          "column": "account_status",
+          "confidence": 0.39999999999999997,
+          "reason": "Posterior: 0.400"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 1.0,
+      "base_confidence": 0.4666666666666666
+    },
+    {
+      "source_table": "orders",
+      "source_column": "order_date",
+      "target_table": "purchases",
+      "target_column": "purchase_date",
+      "confidence": 0.9949999999999999,
+      "rank": 2,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5805555555555556,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4094444444444444,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.85,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 1.0,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.9065555555555557,
+          "boost": 0.25,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "strong_isolation_gap",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "phone",
+          "confidence": 0.7347080484106439,
+          "reason": "Posterior: 0.735"
+        },
+        {
+          "column": "payment_type",
+          "confidence": 0.7226666666666666,
+          "reason": "Posterior: 0.723"
+        },
+        {
+          "column": "status",
+          "confidence": 0.7226666666666666,
+          "reason": "Posterior: 0.723"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 1.0,
+      "base_confidence": 0.5805555555555556
+    },
+    {
+      "source_table": "products",
+      "source_column": "product_description",
+      "target_table": "inventory",
+      "target_column": "description",
+      "confidence": 0.9949999999999999,
+      "rank": 3,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5735969372995328,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.41640306270046723,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.7333333333333333,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.9999999999999999,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6175969372995328,
+          "boost": 0.24,
+          "new_score": 0.8575969372995328,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_5"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "item_name",
+          "confidence": 0.6306666666666666,
+          "reason": "Posterior: 0.631"
+        },
+        {
+          "column": "purchase_date",
+          "confidence": 0.6106666666666666,
+          "reason": "Posterior: 0.611"
+        },
+        {
+          "column": "category",
+          "confidence": 0.559679012345679,
+          "reason": "Posterior: 0.560"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.9999999999999999,
+      "base_confidence": 0.5735969372995328
+    },
+    {
+      "source_table": "customers",
+      "source_column": "phone_number",
+      "target_table": "clients",
+      "target_column": "phone",
+      "confidence": 0.975,
+      "rank": 4,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5347080484106438,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4552919515893562,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.9,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5347080484106438,
+          "boost": 0.18,
+          "new_score": 0.7147080484106438,
+          "reasons": [
+            "source_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "postal_code",
+          "confidence": 0.645,
+          "reason": "Posterior: 0.645"
+        },
+        {
+          "column": "description",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        },
+        {
+          "column": "category",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.9,
+      "base_confidence": 0.5347080484106438
+    },
+    {
+      "source_table": "orders",
+      "source_column": "total_amount",
+      "target_table": "purchases",
+      "target_column": "total_price",
+      "confidence": 0.975,
+      "rank": 5,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5805555555555556,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4094444444444444,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.85,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.9,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6365555555555557,
+          "boost": 0.24,
+          "new_score": 0.8765555555555556,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "unit_price",
+          "confidence": 0.6964285714285715,
+          "reason": "Posterior: 0.696"
+        },
+        {
+          "column": "price",
+          "confidence": 0.5906666666666666,
+          "reason": "Posterior: 0.591"
+        },
+        {
+          "column": "phone",
+          "confidence": 0.5547080484106438,
+          "reason": "Posterior: 0.555"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.9,
+      "base_confidence": 0.5805555555555556
+    },
+    {
+      "source_table": "products",
+      "source_column": "product_category",
+      "target_table": "inventory",
+      "target_column": "category",
+      "confidence": 0.975,
+      "rank": 6,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5958191595217549,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.3941808404782451,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.6666666666666666,
+          "structural_consistency": 0.5
+        },
+        "stability_score": 0.9,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6398191595217549,
+          "boost": 0.24,
+          "new_score": 0.8798191595217549,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_5"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "item_name",
+          "confidence": 0.664,
+          "reason": "Posterior: 0.664"
+        },
+        {
+          "column": "purchase_date",
+          "confidence": 0.644,
+          "reason": "Posterior: 0.644"
+        },
+        {
+          "column": "description",
+          "confidence": 0.5930123456790123,
+          "reason": "Posterior: 0.593"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.9,
+      "base_confidence": 0.5958191595217549
+    },
+    {
+      "source_table": "order_items",
+      "source_column": "order_id",
+      "target_table": "purchase_line_items",
+      "target_column": "purchase_id",
+      "confidence": 0.955,
+      "rank": 7,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6712250448649376,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.3187749551350624,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.5773502691896258,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.95,
+          "structural_consistency": 0.5
+        },
+        "stability_score": 0.8,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.99,
+          "boost": 0.24,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_14"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "purchase_id",
+          "confidence": 0.99,
+          "reason": "Posterior: 0.990"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.8370662965823871,
+          "reason": "Posterior: 0.837"
+        },
+        {
+          "column": "line_item_id",
+          "confidence": 0.8037329632490537,
+          "reason": "Posterior: 0.804"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.8,
+      "base_confidence": 0.6712250448649376
+    },
+    {
+      "source_table": "orders",
+      "source_column": "customer_id",
+      "target_table": "purchases",
+      "target_column": "client_id",
+      "confidence": 0.955,
+      "rank": 8,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6305555555555555,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.35944444444444446,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.95,
+          "structural_consistency": 0.5
+        },
+        "stability_score": 0.8,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.9565555555555556,
+          "boost": 0.24,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "client_id",
+          "confidence": 0.9872222222222222,
+          "reason": "Posterior: 0.987"
+        },
+        {
+          "column": "purchase_id",
+          "confidence": 0.7945410938610403,
+          "reason": "Posterior: 0.795"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.789461719719765,
+          "reason": "Posterior: 0.789"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.8,
+      "base_confidence": 0.6305555555555555
+    },
+    {
+      "source_table": "orders",
+      "source_column": "payment_method",
+      "target_table": "purchases",
+      "target_column": "payment_type",
+      "confidence": 0.955,
+      "rank": 9,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6081196581196582,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.3818803418803418,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.6153846153846154,
+          "structural_consistency": 0.7
+        },
+        "stability_score": 0.8,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6641196581196582,
+          "boost": 0.24,
+          "new_score": 0.9041196581196582,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "purchase_date",
+          "confidence": 0.7093333333333334,
+          "reason": "Posterior: 0.709"
+        },
+        {
+          "column": "phone",
+          "confidence": 0.6731291010422228,
+          "reason": "Posterior: 0.673"
+        },
+        {
+          "column": "item_name",
+          "confidence": 0.6573333333333333,
+          "reason": "Posterior: 0.657"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.8,
+      "base_confidence": 0.6081196581196582
+    },
+    {
+      "source_table": "products",
+      "source_column": "stock_quantity",
+      "target_table": "inventory",
+      "target_column": "quantity_available",
+      "confidence": 0.955,
+      "rank": 10,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5222222222222223,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.46777777777777774,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.8,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5662222222222223,
+          "boost": 0.18,
+          "new_score": 0.7462222222222223,
+          "reasons": [
+            "source_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_5"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "price",
+          "confidence": 0.6139999999999999,
+          "reason": "Posterior: 0.614"
+        },
+        {
+          "column": "active_flag",
+          "confidence": 0.5973333333333333,
+          "reason": "Posterior: 0.597"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.564,
+          "reason": "Posterior: 0.564"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "low",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.8,
+      "base_confidence": 0.5222222222222223
+    },
+    {
+      "source_table": "orders",
+      "source_column": "shipping_address",
+      "target_table": "purchases",
+      "target_column": "delivery_address",
+      "confidence": 0.9349999999999999,
+      "rank": 11,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5222222222222223,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.46777777777777774,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.7,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5782222222222223,
+          "boost": 0.18,
+          "new_score": 0.7582222222222224,
+          "reasons": [
+            "source_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "street_address",
+          "confidence": 0.6477777777777778,
+          "reason": "Posterior: 0.648"
+        },
+        {
+          "column": "purchase_date",
+          "confidence": 0.6426666666666666,
+          "reason": "Posterior: 0.643"
+        },
+        {
+          "column": "item_name",
+          "confidence": 0.5906666666666666,
+          "reason": "Posterior: 0.591"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.7,
+      "base_confidence": 0.5222222222222223
+    },
+    {
+      "source_table": "products",
+      "source_column": "unit_price",
+      "target_table": "purchase_line_items",
+      "target_column": "unit_price",
+      "confidence": 0.9349999999999999,
+      "rank": 12,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.636066296582387,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.353933703417613,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.5163977794943224,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 1.0,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.7,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.9360662965823869,
+          "boost": 0.25,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "strong_isolation_gap",
+            "null_pattern_similarity",
+            "table_pair_evidence_2"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "total_price",
+          "confidence": 0.8045555555555557,
+          "reason": "Posterior: 0.805"
+        },
+        {
+          "column": "price",
+          "confidence": 0.7787080484106439,
+          "reason": "Posterior: 0.779"
+        },
+        {
+          "column": "category",
+          "confidence": 0.6106666666666667,
+          "reason": "Posterior: 0.611"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.7,
+      "base_confidence": 0.636066296582387
+    },
+    {
+      "source_table": "customers",
+      "source_column": "email_address",
+      "target_table": "clients",
+      "target_column": "email",
+      "confidence": 0.9149999999999999,
+      "rank": 13,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5439673076699031,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4460326923300969,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5555555555555556,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.6,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5439673076699031,
+          "boost": 0.24,
+          "new_score": 0.7839673076699031,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "street_address",
+          "confidence": 0.6576543209876543,
+          "reason": "Posterior: 0.658"
+        },
+        {
+          "column": "item_name",
+          "confidence": 0.6422222222222222,
+          "reason": "Posterior: 0.642"
+        },
+        {
+          "column": "delivery_address",
+          "confidence": 0.6308429118773946,
+          "reason": "Posterior: 0.631"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.6,
+      "base_confidence": 0.5439673076699031
+    },
+    {
+      "source_table": "customers",
+      "source_column": "city_name",
+      "target_table": "clients",
+      "target_column": "city",
+      "confidence": 0.9149999999999999,
+      "rank": 14,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5680413817439772,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.42195861825602277,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.5
+        },
+        "stability_score": 0.6,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5680413817439772,
+          "boost": 0.12,
+          "new_score": 0.6880413817439772,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "item_name",
+          "confidence": 0.7938888888888889,
+          "reason": "Posterior: 0.794"
+        },
+        {
+          "column": "client_full_name",
+          "confidence": 0.7264458557658022,
+          "reason": "Posterior: 0.726"
+        },
+        {
+          "column": "category",
+          "confidence": 0.62,
+          "reason": "Posterior: 0.620"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.6,
+      "base_confidence": 0.5680413817439772
+    },
+    {
+      "source_table": "customers",
+      "source_column": "zip_code",
+      "target_table": "clients",
+      "target_column": "postal_code",
+      "confidence": 0.9149999999999999,
+      "rank": 15,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5805555555555556,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4094444444444444,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.85,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.6,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5805555555555556,
+          "boost": 0.18,
+          "new_score": 0.7605555555555557,
+          "reasons": [
+            "source_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "city",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        },
+        {
+          "column": "description",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        },
+        {
+          "column": "country",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.6,
+      "base_confidence": 0.5805555555555556
+    },
+    {
+      "source_table": "order_items",
+      "source_column": "item_id",
+      "target_table": "purchase_line_items",
+      "target_column": "line_item_id",
+      "confidence": 0.9149999999999999,
+      "rank": 16,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6618033988749895,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.3281966011250105,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.6708203932499369,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 1.0,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.6,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.7178033988749896,
+          "boost": 0.12,
+          "new_score": 0.8378033988749896,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_14"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "inventory_id",
+          "confidence": 0.99,
+          "reason": "Posterior: 0.990"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.99,
+          "reason": "Posterior: 0.990"
+        },
+        {
+          "column": "purchase_id",
+          "confidence": 0.7695410938610402,
+          "reason": "Posterior: 0.770"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.6,
+      "base_confidence": 0.6618033988749895
+    },
+    {
+      "source_table": "order_items",
+      "source_column": "product_id",
+      "target_table": "purchase_line_items",
+      "target_column": "inventory_id",
+      "confidence": 0.9149999999999999,
+      "rank": 17,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6495355992499929,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.34046440075000706,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4472135954999579,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.95,
+          "structural_consistency": 0.5
+        },
+        "stability_score": 0.6,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.975535599249993,
+          "boost": 0.24,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_14"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "inventory_id",
+          "confidence": 0.99,
+          "reason": "Posterior: 0.990"
+        },
+        {
+          "column": "purchase_id",
+          "confidence": 0.8343333333333334,
+          "reason": "Posterior: 0.834"
+        },
+        {
+          "column": "client_id",
+          "confidence": 0.7945410938610403,
+          "reason": "Posterior: 0.795"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.6,
+      "base_confidence": 0.6495355992499929
+    },
+    {
+      "source_table": "products",
+      "source_column": "is_active",
+      "target_table": "inventory",
+      "target_column": "active_flag",
+      "confidence": 0.9149999999999999,
+      "rank": 18,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5888888888888889,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4011111111111111,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.7
+        },
+        "stability_score": 0.6,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.632888888888889,
+          "boost": 0.24,
+          "new_score": 0.8728888888888889,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_5"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "inventory_id",
+          "confidence": 0.664,
+          "reason": "Posterior: 0.664"
+        },
+        {
+          "column": "client_id",
+          "confidence": 0.6606666666666667,
+          "reason": "Posterior: 0.661"
+        },
+        {
+          "column": "total_price",
+          "confidence": 0.6606666666666666,
+          "reason": "Posterior: 0.661"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.6,
+      "base_confidence": 0.5888888888888889
+    },
+    {
+      "source_table": "customers",
+      "source_column": "address_line1",
+      "target_table": "clients",
+      "target_column": "street_address",
+      "confidence": 0.8949999999999999,
+      "rank": 19,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5253086419753087,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4646913580246913,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5185185185185185,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.5,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5253086419753087,
+          "boost": 0.18,
+          "new_score": 0.7053086419753087,
+          "reasons": [
+            "source_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "delivery_address",
+          "confidence": 0.6193486590038314,
+          "reason": "Posterior: 0.619"
+        },
+        {
+          "column": "account_status",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        },
+        {
+          "column": "postal_code",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.5,
+      "base_confidence": 0.5253086419753087
+    },
+    {
+      "source_table": "orders",
+      "source_column": "order_id",
+      "target_table": "purchases",
+      "target_column": "purchase_id",
+      "confidence": 0.8949999999999999,
+      "rank": 20,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6055555555555555,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.3844444444444445,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 1.0,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.5,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.9315555555555556,
+          "boost": 0.24,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "line_item_id",
+          "confidence": 0.7644617197197651,
+          "reason": "Posterior: 0.764"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.7420413817439772,
+          "reason": "Posterior: 0.742"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.5,
+      "base_confidence": 0.6055555555555555
+    },
+    {
+      "source_table": "products",
+      "source_column": "product_id",
+      "target_table": "inventory",
+      "target_column": "inventory_id",
+      "confidence": 0.8949999999999999,
+      "rank": 21,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6180413817439772,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.37195861825602283,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 1.0,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.5,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.9320413817439772,
+          "boost": 0.24,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_5"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "inventory_id",
+          "confidence": 0.9013664816245269,
+          "reason": "Posterior: 0.901"
+        },
+        {
+          "column": "purchase_id",
+          "confidence": 0.7495555555555555,
+          "reason": "Posterior: 0.750"
+        },
+        {
+          "column": "client_id",
+          "confidence": 0.707888888888889,
+          "reason": "Posterior: 0.708"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.5,
+      "base_confidence": 0.6180413817439772
+    },
+    {
+      "source_table": "products",
+      "source_column": "product_name",
+      "target_table": "inventory",
+      "target_column": "item_name",
+      "confidence": 0.8949999999999999,
+      "rank": 22,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5805555555555556,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4094444444444444,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.85,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.5,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.8945555555555557,
+          "boost": 0.25,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "strong_isolation_gap",
+            "null_pattern_similarity",
+            "table_pair_evidence_5"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "category",
+          "confidence": 0.7106666666666666,
+          "reason": "Posterior: 0.711"
+        },
+        {
+          "column": "description",
+          "confidence": 0.7106666666666666,
+          "reason": "Posterior: 0.711"
+        },
+        {
+          "column": "client_full_name",
+          "confidence": 0.6931125224324688,
+          "reason": "Posterior: 0.693"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "medium",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.5,
+      "base_confidence": 0.5805555555555556
+    },
+    {
+      "source_table": "customers",
+      "source_column": "customer_name",
+      "target_table": "clients",
+      "target_column": "client_full_name",
+      "confidence": 0.875,
+      "rank": 23,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5731125224324688,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.4168874775675312,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.2886751345948129,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.85,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.4,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5731125224324688,
+          "boost": 0.12,
+          "new_score": 0.6931125224324688,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "item_name",
+          "confidence": 0.7605555555555557,
+          "reason": "Posterior: 0.761"
+        },
+        {
+          "column": "description",
+          "confidence": 0.6547080484106438,
+          "reason": "Posterior: 0.655"
+        },
+        {
+          "column": "category",
+          "confidence": 0.5866666666666667,
+          "reason": "Posterior: 0.587"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.4,
+      "base_confidence": 0.5731125224324688
+    },
+    {
+      "source_table": "customers",
+      "source_column": "state_code",
+      "target_table": "clients",
+      "target_column": "state",
+      "confidence": 0.875,
+      "rank": 24,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5680413817439772,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.42195861825602277,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.5
+        },
+        "stability_score": 0.4,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5680413817439772,
+          "boost": 0.12,
+          "new_score": 0.6880413817439772,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "description",
+          "confidence": 0.62,
+          "reason": "Posterior: 0.620"
+        },
+        {
+          "column": "category",
+          "confidence": 0.62,
+          "reason": "Posterior: 0.620"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.4,
+      "base_confidence": 0.5680413817439772
+    },
+    {
+      "source_table": "customers",
+      "source_column": "country_name",
+      "target_table": "clients",
+      "target_column": "country",
+      "confidence": 0.875,
+      "rank": 25,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6013747150773106,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.38862528492268944,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.7
+        },
+        "stability_score": 0.4,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6013747150773106,
+          "boost": 0.12,
+          "new_score": 0.7213747150773105,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "item_name",
+          "confidence": 0.8272222222222223,
+          "reason": "Posterior: 0.827"
+        },
+        {
+          "column": "client_full_name",
+          "confidence": 0.7597791890991354,
+          "reason": "Posterior: 0.760"
+        },
+        {
+          "column": "description",
+          "confidence": 0.6533333333333333,
+          "reason": "Posterior: 0.653"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.4,
+      "base_confidence": 0.6013747150773106
+    },
+    {
+      "source_table": "customers",
+      "source_column": "customer_status",
+      "target_table": "clients",
+      "target_column": "account_status",
+      "confidence": 0.855,
+      "rank": 26,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6472222222222223,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.34277777777777774,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.85,
+          "structural_consistency": 0.7
+        },
+        "stability_score": 0.3,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6472222222222223,
+          "boost": 0.24,
+          "new_score": 0.8872222222222222,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "description",
+          "confidence": 0.7213747150773105,
+          "reason": "Posterior: 0.721"
+        },
+        {
+          "column": "status",
+          "confidence": 0.7013747150773105,
+          "reason": "Posterior: 0.701"
+        },
+        {
+          "column": "country",
+          "confidence": 0.6533333333333333,
+          "reason": "Posterior: 0.653"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.3,
+      "base_confidence": 0.6472222222222223
+    },
+    {
+      "source_table": "orders",
+      "source_column": "order_status",
+      "target_table": "purchases",
+      "target_column": "status",
+      "confidence": 0.835,
+      "rank": 27,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6013747150773106,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.38862528492268944,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.4082482904638631,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.7
+        },
+        "stability_score": 0.2,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6573747150773106,
+          "boost": 0.24,
+          "new_score": 0.8973747150773106,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_8"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "account_status",
+          "confidence": 0.7672222222222222,
+          "reason": "Posterior: 0.767"
+        },
+        {
+          "column": "phone",
+          "confidence": 0.7213747150773105,
+          "reason": "Posterior: 0.721"
+        },
+        {
+          "column": "delivery_address",
+          "confidence": 0.7093333333333334,
+          "reason": "Posterior: 0.709"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.2,
+      "base_confidence": 0.6013747150773106
+    },
+    {
+      "source_table": "order_items",
+      "source_column": "quantity",
+      "target_table": "purchase_line_items",
+      "target_column": "qty",
+      "confidence": 0.8323592915192648,
+      "rank": 28,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5587185830385294,
+        "final_posterior": 0.9047185830385296,
+        "confidence_delta": 0.3460000000000002,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.2886751345948129,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.36363636363636365,
+          "structural_consistency": 0.7
+        },
+        "stability_score": 0.4,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.6147185830385294,
+          "boost": 0.12,
+          "new_score": 0.7347185830385294,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_14"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "purchase_id",
+          "confidence": 0.8007791890991356,
+          "reason": "Posterior: 0.801"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.7356998149578603,
+          "reason": "Posterior: 0.736"
+        },
+        {
+          "column": "unit_price",
+          "confidence": 0.7356998149578602,
+          "reason": "Posterior: 0.736"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.9047185830385296,
+      "stability_score": 0.4,
+      "base_confidence": 0.5587185830385294
+    },
+    {
+      "source_table": "customers",
+      "source_column": "customer_id",
+      "target_table": "clients",
+      "target_column": "client_id",
+      "confidence": 0.7949999999999999,
+      "rank": 29,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.6055555555555555,
+        "final_posterior": 0.99,
+        "confidence_delta": 0.3844444444444445,
+        "rank_percentile": 1.0,
+        "signal_scores": {
+          "name_embedding": 0.3333333333333334,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 1.0,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.0,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.8755555555555555,
+          "boost": 0.24,
+          "new_score": 0.99,
+          "reasons": [
+            "mutual_best_match",
+            "null_pattern_similarity",
+            "table_pair_evidence_6"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "client_id",
+          "confidence": 0.933888888888889,
+          "reason": "Posterior: 0.934"
+        },
+        {
+          "column": "inventory_id",
+          "confidence": 0.7380413817439772,
+          "reason": "Posterior: 0.738"
+        },
+        {
+          "column": "purchase_id",
+          "confidence": 0.7055555555555555,
+          "reason": "Posterior: 0.706"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.99,
+      "stability_score": 0.0,
+      "base_confidence": 0.6055555555555555
+    },
+    {
+      "source_table": "order_items",
+      "source_column": "item_price",
+      "target_table": "inventory",
+      "target_column": "price",
+      "confidence": 0.7552961158827729,
+      "rank": 30,
+      "mapping_type": "N:1",
+      "reasoning": {
+        "base_posterior": 0.5255922317655456,
+        "final_posterior": 0.7705922317655457,
+        "confidence_delta": 0.2450000000000001,
+        "rank_percentile": 0.9666666666666667,
+        "signal_scores": {
+          "name_embedding": 0.3535533905932738,
+          "datatype_compatibility": 1.0,
+          "value_distribution": 0.5,
+          "mutual_information": 0.5,
+          "key_pattern": 0.5,
+          "structural_consistency": 0.3
+        },
+        "stability_score": 0.4,
+        "inversion_corrected": false,
+        "reinforcement": {
+          "base_score": 0.5255922317655456,
+          "boost": 0.12,
+          "new_score": 0.6455922317655456,
+          "reasons": [
+            "null_pattern_similarity",
+            "table_pair_evidence_4"
+          ]
+        }
+      },
+      "alternatives": [
+        {
+          "column": "total_price",
+          "confidence": 0.7445410938610403,
+          "reason": "Posterior: 0.745"
+        },
+        {
+          "column": "qty",
+          "confidence": 0.5676666666666665,
+          "reason": "Posterior: 0.568"
+        }
+      ],
+      "requires_transformation": false,
+      "transformation_type": null,
+      "risk_level": "high",
+      "posterior_confidence": 0.7705922317655457,
+      "stability_score": 0.4,
+      "base_confidence": 0.5255922317655456
+    }
+  ],
+  "suggested_mappings": [],
+  "unmapped_source_columns": [
+    {
+      "table": "customers",
+      "column": "address_line2",
+      "type": "TEXT"
+    }
+  ],
+  "unmapped_target_columns": [],
+  "confidence_summary": {
+    "high": 28,
+    "medium": 2,
+    "low": 0
+  },
+  "skipped_mappings": [],
+  "rejected_mappings": []
+}

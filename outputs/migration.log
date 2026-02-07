@@ -1,0 +1,206 @@
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ╔══════════════════════════════════════════════════════════════════════════════╗
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ║          AI-POWERED INTELLIGENT DATA MIGRATION SYSTEM                        ║
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ╚══════════════════════════════════════════════════════════════════════════════╝
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | 
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem |   Creating Sample Databases
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ✓ Sample databases created successfully
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | \n--- Connecting to Databases ---
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ✓ Connected to sqlite database: data/source_db/legacy_system.db
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ✓ Connected to sqlite database: data/target_db/modern_system.db
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ✓ All database connections established
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem |   Schema Discovery & Profiling
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | \n--- Discovering Schema: data/source_db/legacy_system.db ---
+2026-02-07 14:45:41 | [32mINFO[0m | MigrationSystem | Found 4 tables
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ✓ Schema discovery complete: 4 tables profiled
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | \n--- Discovering Schema: data/target_db/modern_system.db ---
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | Found 4 tables
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ✓ Schema discovery complete: 4 tables profiled
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   AI-Powered Column Mapping
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | Initializing AI-Powered Mapping Engine (PRODUCTION MODE)...
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ✓ AI Mapping Engine Ready
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   → 6 signal scorers active
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   → 5 enhancement stages
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   → Adaptive weighting enabled
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   → Inversion detection enabled
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   ═══════════════════════════════════════════════════════
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |     AI-POWERED COLUMN MAPPING - PRODUCTION MODE
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |   ═══════════════════════════════════════════════════════
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | 
+📊 Schema Analysis:
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |    Source: 31 columns across 4 tables
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |    Target: 30 columns across 4 tables
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | 
+🔍 Stage 1: Multi-Signal Analysis
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem |    ✓ Computed 6 signals for 930 pairs
+2026-02-07 14:45:42 | [32mINFO[0m | MigrationSystem | 
+⚖️  Stage 2: Adaptive Signal Weighting
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+🔧 Stage 3: Inversion Detection & Correction
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ No inversion detected
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+📝 Stage 4: Name-Based Reinforcement
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Applied semantic name matching
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+🏗️  Stage 5: Table-Level Priors
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Injected statistical priors
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+💪 Stage 6: Confidence Reinforcement
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Reinforced 474 high-evidence mappings
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+📈 Stage 7: Relative Rank Boosting
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Applied soft-max rank boosting
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+🎯 Stage 8: Global Optimization
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Found 30 optimal assignments
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+🔄 Stage 9: EM Iterative Refinement
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Converged in 5 iterations
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+📊 Stage 10: Recall Expansion
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Recovered 0 additional mappings
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+🛡️  Stage 11: Anti-Overpenalization Safeguards
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem |    ✓ Protected 0 sparse-evidence mappings
+2026-02-07 14:45:43 | [32mINFO[0m | MigrationSystem | 
+📉 Stage 12: Stability Analysis
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |    ✓ Bootstrap stability computed
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |   
+═══════════════════════════════════════════════════════
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |     FINAL COLUMN MAPPINGS (1:1)
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |   ═══════════════════════════════════════════════════════
+
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Mapping report saved: outputs\mapping_report.json
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |   Risk Assessment (INNOVATION)
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n--- Generating Risk Assessment Report ---
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ✓ Risk assessment complete: 0 critical, 0 high risk
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |   Human-in-the-Loop Approval (INNOVATION)
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n--- Simulating Human-in-the-Loop Approval ---
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ✓ Approval simulation complete: 10 auto-approved, 20 need review, 0 rejected
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Approval rate: 33.3%
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Auto-approved: 10
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Need review: 20
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Rejected: 0
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |   Data Transformation & Migration
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem |   Executing Data Migration
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Migrating table: customers
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n--- Applying Data Transformations ---
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ✓ Transformations complete: 0 rules applied
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ✓ Inserted 50 rows into clients
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ✓   ✓ 50 rows loaded successfully
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | Migrating table: orders
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | \n--- Applying Data Transformations ---
+2026-02-07 14:45:46 | [32mINFO[0m | MigrationSystem | ✓ Transformations complete: 0 rules applied
+2026-02-07 14:45:47 | [32mINFO[0m | MigrationSystem | ✓ Inserted 100 rows into purchases
+2026-02-07 14:45:47 | [32mINFO[0m | MigrationSystem | ✓   ✓ 100 rows loaded successfully
+2026-02-07 14:45:47 | [32mINFO[0m | MigrationSystem | Migrating table: products
+2026-02-07 14:45:47 | [32mINFO[0m | MigrationSystem | \n--- Applying Data Transformations ---
+2026-02-07 14:45:47 | [32mINFO[0m | MigrationSystem | ✓ Transformations complete: 0 rules applied
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem | ✓ Inserted 0 rows into inventory
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem |   Skipped 30 duplicate rows
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem | ✓   ✓ 0 rows loaded successfully
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem |   ⊙ 30 duplicate rows skipped
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem | Migrating table: order_items
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem | \n--- Applying Data Transformations ---
+2026-02-07 14:45:48 | [32mINFO[0m | MigrationSystem | ✓ Transformations complete: 0 rules applied
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | ✓ Inserted 0 rows into purchase_line_items
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem |   Skipped 298 duplicate rows
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | ✓   ✓ 0 rows loaded successfully
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem |   ⊙ 298 duplicate rows skipped
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | ✓ Migration complete: 150/478 rows migrated successfully
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem |   328 duplicate rows skipped
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem |   Duration: 4.45 seconds
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem |   Data Quality Validation
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem |   Validating Migration
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | Validating: customers → clients
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | Validating: orders → purchases
+2026-02-07 14:45:50 | [32mINFO[0m | MigrationSystem | Validating: products → inventory
+2026-02-07 14:45:50 | [33mWARNING[0m | MigrationSystem |   ✗ Row count mismatch: 30 → 0
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | Validating: order_items → purchase_line_items
+2026-02-07 14:45:51 | [33mWARNING[0m | MigrationSystem |   ✗ Row count mismatch: 298 → 0
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ✓ Validation complete: 66/68 checks passed
+2026-02-07 14:45:51 | [33mWARNING[0m | MigrationSystem |   2 checks failed
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | Validation report saved: outputs\validation_report.json
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem |   Anomaly Detection (INNOVATION)
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n--- Running Anomaly Detection ---
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ✓ Anomaly detection complete: 0 columns with anomalies
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem |   Self-Healing Suggestions (INNOVATION)
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n--- Generating Self-Healing Suggestions ---
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ✓ Generated healing suggestions for 2 failed mappings
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem |   Generating Explanations
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n--- Generating Mapping Explanations ---
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ✓ Generated explanations for 30 mappings
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | Explanations saved: outputs\explanations.txt
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem |   Generating Visualization Dashboard
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:51 | [32mINFO[0m | MigrationSystem | \n--- Generating Interactive Dashboard ---
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ Dashboard created: outputs\migration_dashboard.html
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | Dashboard saved: outputs\migration_dashboard.html
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | Database connection closed
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | Database connection closed
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | All database connections closed
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | \n================================================================================
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   Migration Complete - Summary
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ================================================================================\n
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Schema Discovery & Profiling
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ AI-Powered Mapping
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Risk Assessment
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Data Transformation
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Migration Execution
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Validation
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Anomaly Detection
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Explainability
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | ✓ ✓ Visualization
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | 
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | 📊 Generated Outputs:
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Dashboard: outputs\migration_dashboard.html
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Mapping Report: outputs\mapping_report.json
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Validation Report: outputs\validation_report.json
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Explanations: outputs\explanations.txt
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Stakeholder Summary: outputs/stakeholder_summary.txt
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Risk Report: outputs/risk_report.json
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Anomaly Report: outputs/anomaly_report.json
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   • Healing Suggestions: outputs/healing_report.json
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | 
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem | 🎯 Next Steps:
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   1. Open the dashboard in a web browser
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |      file://C:\Users\VANSH GARG\OneDrive\Documents\me\.vscode\AI_data_migrator\outputs\migration_dashboard.html
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   2. Review mapping explanations
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   3. Check validation results
+2026-02-07 14:45:53 | [32mINFO[0m | MigrationSystem |   4. Verify migrated data in target database

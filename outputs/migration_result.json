@@ -1,0 +1,58 @@
+{
+  "success": true,
+  "records": [
+    {
+      "source_table": "customers",
+      "target_table": "clients",
+      "rows_attempted": 50,
+      "rows_succeeded": 50,
+      "rows_failed": 0,
+      "rows_skipped": 0,
+      "start_time": "2026-02-07T14:45:46.233525",
+      "end_time": "2026-02-07T14:45:46.770226",
+      "duration_seconds": 0.536701,
+      "errors": []
+    },
+    {
+      "source_table": "orders",
+      "target_table": "purchases",
+      "rows_attempted": 100,
+      "rows_succeeded": 100,
+      "rows_failed": 0,
+      "rows_skipped": 0,
+      "start_time": "2026-02-07T14:45:46.770226",
+      "end_time": "2026-02-07T14:45:47.791738",
+      "duration_seconds": 1.021512,
+      "errors": []
+    },
+    {
+      "source_table": "products",
+      "target_table": "inventory",
+      "rows_attempted": 30,
+      "rows_succeeded": 0,
+      "rows_failed": 0,
+      "rows_skipped": 30,
+      "start_time": "2026-02-07T14:45:47.793762",
+      "end_time": "2026-02-07T14:45:48.239888",
+      "duration_seconds": 0.446126,
+      "errors": []
+    },
+    {
+      "source_table": "order_items",
+      "target_table": "purchase_line_items",
+      "rows_attempted": 298,
+      "rows_succeeded": 0,
+      "rows_failed": 0,
+      "rows_skipped": 298,
+      "start_time": "2026-02-07T14:45:48.241149",
+      "end_time": "2026-02-07T14:45:50.686953",
+      "duration_seconds": 2.445804,
+      "errors": []
+    }
+  ],
+  "total_rows_attempted": 478,
+  "total_rows_succeeded": 150,
+  "total_rows_failed": 0,
+  "total_rows_skipped": 328,
+  "total_duration_seconds": 4.453428
+}

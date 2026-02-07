@@ -1,0 +1,804 @@
+{
+  "overall_status": "failed",
+  "total_checks": 68,
+  "passed_checks": 66,
+  "failed_checks": 2,
+  "summary": {
+    "checks_by_type": {
+      "row_count": {
+        "passed": 2,
+        "failed": 2
+      },
+      "null_drift": {
+        "passed": 28,
+        "failed": 0
+      },
+      "duplicates": {
+        "passed": 4,
+        "failed": 0
+      },
+      "data_type": {
+        "passed": 28,
+        "failed": 0
+      },
+      "pattern_validation": {
+        "passed": 1,
+        "failed": 0
+      },
+      "referential_integrity": {
+        "passed": 3,
+        "failed": 0
+      }
+    },
+    "checks_by_severity": {
+      "info": 66,
+      "critical": 2
+    },
+    "critical_issues": [
+      "Row Count: products \u2192 inventory",
+      "Row Count: order_items \u2192 purchase_line_items"
+    ],
+    "warnings": []
+  },
+  "checks": [
+    {
+      "check_name": "Row Count: customers \u2192 clients",
+      "check_type": "row_count",
+      "passed": true,
+      "details": {
+        "source_count": 50,
+        "target_count": 50,
+        "difference": 0,
+        "tolerance": 0.5
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: customer_since \u2192 registration_date",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: phone_number \u2192 phone",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: email_address \u2192 email",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: city_name \u2192 city",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: zip_code \u2192 postal_code",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: address_line1 \u2192 street_address",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: customer_name \u2192 client_full_name",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: state_code \u2192 state",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: country_name \u2192 country",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: customer_status \u2192 account_status",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: customer_id \u2192 client_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Duplicate Check: clients",
+      "check_type": "duplicates",
+      "passed": true,
+      "details": {
+        "duplicate_count": 0,
+        "primary_keys": [
+          "client_id"
+        ]
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.registration_date",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "registration_date",
+        "type": "DATE"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.phone",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "phone",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.email",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "email",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.city",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "city",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.postal_code",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "postal_code",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.street_address",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "street_address",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.client_full_name",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "client_full_name",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.state",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "state",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.country",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "country",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.account_status",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "account_status",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: clients.client_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "client_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Email Pattern: email",
+      "check_type": "pattern_validation",
+      "passed": true,
+      "details": {
+        "column": "email",
+        "pattern": "email",
+        "validity_percentage": 100.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Row Count: orders \u2192 purchases",
+      "check_type": "row_count",
+      "passed": true,
+      "details": {
+        "source_count": 100,
+        "target_count": 100,
+        "difference": 0,
+        "tolerance": 1.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: order_date \u2192 purchase_date",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: total_amount \u2192 total_price",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: customer_id \u2192 client_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: payment_method \u2192 payment_type",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: shipping_address \u2192 delivery_address",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: order_id \u2192 purchase_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: order_status \u2192 status",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0.0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Duplicate Check: purchases",
+      "check_type": "duplicates",
+      "passed": true,
+      "details": {
+        "duplicate_count": 0,
+        "primary_keys": [
+          "purchase_id"
+        ]
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Referential Integrity: purchases.client_id",
+      "check_type": "referential_integrity",
+      "passed": true,
+      "details": {
+        "table": "purchases",
+        "column": "client_id",
+        "references": "clients.client_id",
+        "orphan_count": 0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.purchase_date",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "purchase_date",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.total_price",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "total_price",
+        "type": "REAL"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.client_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "client_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.payment_type",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "payment_type",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.delivery_address",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "delivery_address",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.purchase_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "purchase_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchases.status",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "status",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Row Count: products \u2192 inventory",
+      "check_type": "row_count",
+      "passed": false,
+      "details": {
+        "source_count": 30,
+        "target_count": 0,
+        "difference": 30,
+        "tolerance": 0.3
+      },
+      "severity": "critical"
+    },
+    {
+      "check_name": "Null Drift: product_description \u2192 description",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: product_category \u2192 category",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: stock_quantity \u2192 quantity_available",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: is_active \u2192 active_flag",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: product_id \u2192 inventory_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: product_name \u2192 item_name",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Duplicate Check: inventory",
+      "check_type": "duplicates",
+      "passed": true,
+      "details": {
+        "duplicate_count": 0,
+        "primary_keys": [
+          "inventory_id"
+        ]
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: inventory.description",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "description",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: inventory.category",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "category",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: inventory.quantity_available",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "quantity_available",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: inventory.active_flag",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "active_flag",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: inventory.inventory_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "inventory_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: inventory.item_name",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "item_name",
+        "type": "TEXT"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Row Count: order_items \u2192 purchase_line_items",
+      "check_type": "row_count",
+      "passed": false,
+      "details": {
+        "source_count": 298,
+        "target_count": 0,
+        "difference": 298,
+        "tolerance": 2.98
+      },
+      "severity": "critical"
+    },
+    {
+      "check_name": "Null Drift: order_id \u2192 purchase_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: item_id \u2192 line_item_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: product_id \u2192 inventory_id",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Null Drift: quantity \u2192 qty",
+      "check_type": "null_drift",
+      "passed": true,
+      "details": {
+        "source_null_pct": 0.0,
+        "target_null_pct": 0,
+        "drift": 0.0,
+        "threshold": 5.0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Duplicate Check: purchase_line_items",
+      "check_type": "duplicates",
+      "passed": true,
+      "details": {
+        "duplicate_count": 0,
+        "primary_keys": [
+          "line_item_id"
+        ]
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Referential Integrity: purchase_line_items.purchase_id",
+      "check_type": "referential_integrity",
+      "passed": true,
+      "details": {
+        "table": "purchase_line_items",
+        "column": "purchase_id",
+        "references": "purchases.purchase_id",
+        "orphan_count": 0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Referential Integrity: purchase_line_items.inventory_id",
+      "check_type": "referential_integrity",
+      "passed": true,
+      "details": {
+        "table": "purchase_line_items",
+        "column": "inventory_id",
+        "references": "inventory.inventory_id",
+        "orphan_count": 0
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchase_line_items.purchase_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "purchase_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchase_line_items.line_item_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "line_item_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchase_line_items.inventory_id",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "inventory_id",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    },
+    {
+      "check_name": "Data Type: purchase_line_items.qty",
+      "check_type": "data_type",
+      "passed": true,
+      "details": {
+        "column": "qty",
+        "type": "INTEGER"
+      },
+      "severity": "info"
+    }
+  ]
+}

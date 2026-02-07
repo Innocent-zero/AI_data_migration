@@ -1,0 +1,29 @@
+{
+  "total_failed_mappings": 2,
+  "suggestions": [
+    {
+      "mapping": "customer_since \u2192 registration_date",
+      "failure_reason": "Type conversion error",
+      "suggestions": [
+        {
+          "type": "type_conversion",
+          "description": "Add explicit type conversion from None to None",
+          "code": "pd.to_numeric(df['customer_since'], errors='coerce')",
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "mapping": "order_date \u2192 purchase_date",
+      "failure_reason": "Type conversion error",
+      "suggestions": [
+        {
+          "type": "type_conversion",
+          "description": "Add explicit type conversion from None to None",
+          "code": "pd.to_numeric(df['order_date'], errors='coerce')",
+          "confidence": 0.8
+        }
+      ]
+    }
+  ]
+}

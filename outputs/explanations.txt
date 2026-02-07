@@ -1,0 +1,1755 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║               AI-POWERED DATA MIGRATION SYSTEM                               ║
+║                    MAPPING EXPLANATIONS REPORT                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+EXECUTIVE SUMMARY
+================================================================================
+Total Mappings: 30
+  • High Confidence (≥0.8): 28 (93.3%)
+  • Medium Confidence (0.5-0.8): 2 (6.7%)
+  • Low Confidence (<0.5): 0 (0.0%)
+
+Risk Distribution:
+  • Low Risk: 10
+  • Medium Risk: 12
+  • High Risk: 8
+
+
+
+MAPPING 1 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.customer_since → clients.registration_date
+Confidence: 0.99 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. purchase_date
+   Confidence: 0.40
+   Reason for rejection: Posterior: 0.400
+
+2. postal_code
+   Confidence: 0.40
+   Reason for rejection: Posterior: 0.400
+
+3. account_status
+   Confidence: 0.40
+   Reason for rejection: Posterior: 0.400
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 2 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.order_date → purchases.purchase_date
+Confidence: 0.99 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. phone
+   Confidence: 0.73
+   Reason for rejection: Posterior: 0.735
+
+2. payment_type
+   Confidence: 0.72
+   Reason for rejection: Posterior: 0.723
+
+3. status
+   Confidence: 0.72
+   Reason for rejection: Posterior: 0.723
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 3 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.product_description → inventory.description
+Confidence: 0.99 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. item_name
+   Confidence: 0.63
+   Reason for rejection: Posterior: 0.631
+
+2. purchase_date
+   Confidence: 0.61
+   Reason for rejection: Posterior: 0.611
+
+3. category
+   Confidence: 0.56
+   Reason for rejection: Posterior: 0.560
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 4 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.phone_number → clients.phone
+Confidence: 0.97 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. postal_code
+   Confidence: 0.65
+   Reason for rejection: Posterior: 0.645
+
+2. description
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+3. category
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 5 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.total_amount → purchases.total_price
+Confidence: 0.97 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. unit_price
+   Confidence: 0.70
+   Reason for rejection: Posterior: 0.696
+
+2. price
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.591
+
+3. phone
+   Confidence: 0.55
+   Reason for rejection: Posterior: 0.555
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 6 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.product_category → inventory.category
+Confidence: 0.97 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. item_name
+   Confidence: 0.66
+   Reason for rejection: Posterior: 0.664
+
+2. purchase_date
+   Confidence: 0.64
+   Reason for rejection: Posterior: 0.644
+
+3. description
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.593
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 7 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: order_items.order_id → purchase_line_items.purchase_id
+Confidence: 0.95 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. purchase_id
+   Confidence: 0.99
+   Reason for rejection: Posterior: 0.990
+
+2. inventory_id
+   Confidence: 0.84
+   Reason for rejection: Posterior: 0.837
+
+3. line_item_id
+   Confidence: 0.80
+   Reason for rejection: Posterior: 0.804
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 8 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.customer_id → purchases.client_id
+Confidence: 0.95 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. client_id
+   Confidence: 0.99
+   Reason for rejection: Posterior: 0.987
+
+2. purchase_id
+   Confidence: 0.79
+   Reason for rejection: Posterior: 0.795
+
+3. inventory_id
+   Confidence: 0.79
+   Reason for rejection: Posterior: 0.789
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 9 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.payment_method → purchases.payment_type
+Confidence: 0.95 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. purchase_date
+   Confidence: 0.71
+   Reason for rejection: Posterior: 0.709
+
+2. phone
+   Confidence: 0.67
+   Reason for rejection: Posterior: 0.673
+
+3. item_name
+   Confidence: 0.66
+   Reason for rejection: Posterior: 0.657
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 10 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.stock_quantity → inventory.quantity_available
+Confidence: 0.95 (High)
+Mapping Type: N:1
+Risk Level: LOW
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+✓ LOW RISK - Safe to proceed with this mapping
+  • High confidence score
+  • No critical data type mismatches
+  • Not a primary or foreign key column
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. price
+   Confidence: 0.61
+   Reason for rejection: Posterior: 0.614
+
+2. active_flag
+   Confidence: 0.60
+   Reason for rejection: Posterior: 0.597
+
+3. inventory_id
+   Confidence: 0.56
+   Reason for rejection: Posterior: 0.564
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+✓ APPROVE - This mapping can be automatically approved and migrated
+
+================================================================================
+
+
+MAPPING 11 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.shipping_address → purchases.delivery_address
+Confidence: 0.93 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. street_address
+   Confidence: 0.65
+   Reason for rejection: Posterior: 0.648
+
+2. purchase_date
+   Confidence: 0.64
+   Reason for rejection: Posterior: 0.643
+
+3. item_name
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.591
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 12 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.unit_price → purchase_line_items.unit_price
+Confidence: 0.93 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. total_price
+   Confidence: 0.80
+   Reason for rejection: Posterior: 0.805
+
+2. price
+   Confidence: 0.78
+   Reason for rejection: Posterior: 0.779
+
+3. category
+   Confidence: 0.61
+   Reason for rejection: Posterior: 0.611
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 13 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.email_address → clients.email
+Confidence: 0.91 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. street_address
+   Confidence: 0.66
+   Reason for rejection: Posterior: 0.658
+
+2. item_name
+   Confidence: 0.64
+   Reason for rejection: Posterior: 0.642
+
+3. delivery_address
+   Confidence: 0.63
+   Reason for rejection: Posterior: 0.631
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 14 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.city_name → clients.city
+Confidence: 0.91 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. item_name
+   Confidence: 0.79
+   Reason for rejection: Posterior: 0.794
+
+2. client_full_name
+   Confidence: 0.73
+   Reason for rejection: Posterior: 0.726
+
+3. category
+   Confidence: 0.62
+   Reason for rejection: Posterior: 0.620
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 15 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.zip_code → clients.postal_code
+Confidence: 0.91 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. city
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+2. description
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+3. country
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 16 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: order_items.item_id → purchase_line_items.line_item_id
+Confidence: 0.91 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. inventory_id
+   Confidence: 0.99
+   Reason for rejection: Posterior: 0.990
+
+2. inventory_id
+   Confidence: 0.99
+   Reason for rejection: Posterior: 0.990
+
+3. purchase_id
+   Confidence: 0.77
+   Reason for rejection: Posterior: 0.770
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 17 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: order_items.product_id → purchase_line_items.inventory_id
+Confidence: 0.91 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. inventory_id
+   Confidence: 0.99
+   Reason for rejection: Posterior: 0.990
+
+2. purchase_id
+   Confidence: 0.83
+   Reason for rejection: Posterior: 0.834
+
+3. client_id
+   Confidence: 0.79
+   Reason for rejection: Posterior: 0.795
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 18 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.is_active → inventory.active_flag
+Confidence: 0.91 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. inventory_id
+   Confidence: 0.66
+   Reason for rejection: Posterior: 0.664
+
+2. client_id
+   Confidence: 0.66
+   Reason for rejection: Posterior: 0.661
+
+3. total_price
+   Confidence: 0.66
+   Reason for rejection: Posterior: 0.661
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 19 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.address_line1 → clients.street_address
+Confidence: 0.89 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. delivery_address
+   Confidence: 0.62
+   Reason for rejection: Posterior: 0.619
+
+2. account_status
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+3. postal_code
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 20 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.order_id → purchases.purchase_id
+Confidence: 0.89 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. line_item_id
+   Confidence: 0.76
+   Reason for rejection: Posterior: 0.764
+
+2. inventory_id
+   Confidence: 0.74
+   Reason for rejection: Posterior: 0.742
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 21 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.product_id → inventory.inventory_id
+Confidence: 0.89 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. inventory_id
+   Confidence: 0.90
+   Reason for rejection: Posterior: 0.901
+
+2. purchase_id
+   Confidence: 0.75
+   Reason for rejection: Posterior: 0.750
+
+3. client_id
+   Confidence: 0.71
+   Reason for rejection: Posterior: 0.708
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 22 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: products.product_name → inventory.item_name
+Confidence: 0.89 (High)
+Mapping Type: N:1
+Risk Level: MEDIUM
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+~ MEDIUM RISK - Proceed with caution
+  • Moderate confidence score, or
+  • Key column involved, or
+  • Some data type differences
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. category
+   Confidence: 0.71
+   Reason for rejection: Posterior: 0.711
+
+2. description
+   Confidence: 0.71
+   Reason for rejection: Posterior: 0.711
+
+3. client_full_name
+   Confidence: 0.69
+   Reason for rejection: Posterior: 0.693
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 23 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.customer_name → clients.client_full_name
+Confidence: 0.88 (High)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. item_name
+   Confidence: 0.76
+   Reason for rejection: Posterior: 0.761
+
+2. description
+   Confidence: 0.65
+   Reason for rejection: Posterior: 0.655
+
+3. category
+   Confidence: 0.59
+   Reason for rejection: Posterior: 0.587
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 24 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.state_code → clients.state
+Confidence: 0.88 (High)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. description
+   Confidence: 0.62
+   Reason for rejection: Posterior: 0.620
+
+2. category
+   Confidence: 0.62
+   Reason for rejection: Posterior: 0.620
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 25 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.country_name → clients.country
+Confidence: 0.88 (High)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. item_name
+   Confidence: 0.83
+   Reason for rejection: Posterior: 0.827
+
+2. client_full_name
+   Confidence: 0.76
+   Reason for rejection: Posterior: 0.760
+
+3. description
+   Confidence: 0.65
+   Reason for rejection: Posterior: 0.653
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 26 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.customer_status → clients.account_status
+Confidence: 0.85 (High)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. description
+   Confidence: 0.72
+   Reason for rejection: Posterior: 0.721
+
+2. status
+   Confidence: 0.70
+   Reason for rejection: Posterior: 0.701
+
+3. country
+   Confidence: 0.65
+   Reason for rejection: Posterior: 0.653
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 27 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: orders.order_status → purchases.status
+Confidence: 0.83 (High)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. account_status
+   Confidence: 0.77
+   Reason for rejection: Posterior: 0.767
+
+2. phone
+   Confidence: 0.72
+   Reason for rejection: Posterior: 0.721
+
+3. delivery_address
+   Confidence: 0.71
+   Reason for rejection: Posterior: 0.709
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 28 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: order_items.quantity → purchase_line_items.qty
+Confidence: 0.83 (High)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+✓ HIGH CONFIDENCE - This mapping is highly reliable and can be auto-approved.
+  The semantic meaning, data patterns, and context all strongly indicate
+  that these columns represent the same business entity.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. purchase_id
+   Confidence: 0.80
+   Reason for rejection: Posterior: 0.801
+
+2. inventory_id
+   Confidence: 0.74
+   Reason for rejection: Posterior: 0.736
+
+3. unit_price
+   Confidence: 0.74
+   Reason for rejection: Posterior: 0.736
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 29 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: customers.customer_id → clients.client_id
+Confidence: 0.79 (Medium)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+~ MEDIUM CONFIDENCE - This mapping is reasonable but should be reviewed.
+  While there are similarities between the columns, some differences
+  exist that warrant human verification before migration.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. client_id
+   Confidence: 0.93
+   Reason for rejection: Posterior: 0.934
+
+2. inventory_id
+   Confidence: 0.74
+   Reason for rejection: Posterior: 0.738
+
+3. purchase_id
+   Confidence: 0.71
+   Reason for rejection: Posterior: 0.706
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================
+
+
+MAPPING 30 of 30
+================================================================================
+COLUMN MAPPING EXPLANATION
+================================================================================
+
+Mapping: order_items.item_price → inventory.price
+Confidence: 0.76 (Medium)
+Mapping Type: N:1
+Risk Level: HIGH
+
+REASONING:
+--------------------------------------------------------------------------------
+• Semantic Similarity: 0.00
+  ⚠ Weak semantic match - column names may represent different concepts
+
+• Data Pattern Similarity: 0.00
+  ⚠ Data patterns differ - value formats may need transformation
+
+• Context Similarity: 0.00
+  ⚠ Context mismatch - significant type or constraint differences
+
+ASSESSMENT:
+--------------------------------------------------------------------------------
+~ MEDIUM CONFIDENCE - This mapping is reasonable but should be reviewed.
+  While there are similarities between the columns, some differences
+  exist that warrant human verification before migration.
+
+TRANSFORMATION: Not required - direct mapping possible
+
+RISK ANALYSIS:
+--------------------------------------------------------------------------------
+⚠ HIGH RISK - Requires careful review
+  • Low confidence score, or
+  • Critical column (PK/FK) with uncertainties, or
+  • Significant data type or pattern mismatches
+
+ALTERNATIVE MAPPINGS CONSIDERED:
+--------------------------------------------------------------------------------
+1. total_price
+   Confidence: 0.74
+   Reason for rejection: Posterior: 0.745
+
+2. qty
+   Confidence: 0.57
+   Reason for rejection: Posterior: 0.568
+
+RECOMMENDATIONS:
+--------------------------------------------------------------------------------
+~ REVIEW - Recommend manual review before migration
+  • Verify that business logic aligns with this mapping
+  • Check sample data to confirm semantic correctness
+
+================================================================================

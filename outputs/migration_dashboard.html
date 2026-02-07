@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Data Migration Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-value {
+            font-size: 3em;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .stat-card.high { border-left: 5px solid #28a745; }
+        .stat-card.medium { border-left: 5px solid #ffc107; }
+        .stat-card.low { border-left: 5px solid #dc3545; }
+        .stat-card.info { border-left: 5px solid #17a2b8; }
+        
+        .visualization {
+            padding: 40px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #666;
+            text-transform: uppercase;
+            font-size: 0.85em;
+            letter-spacing: 1px;
+        }
+        
+        tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .confidence-badge {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            display: inline-block;
+        }
+        
+        .confidence-high { background: #d4edda; color: #155724; }
+        .confidence-medium { background: #fff3cd; color: #856404; }
+        .confidence-low { background: #f8d7da; color: #721c24; }
+        
+        .footer {
+            padding: 30px;
+            text-align: center;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 AI-Powered Data Migration Dashboard</h1>
+            <p>Intelligent Mapping • Full Explainability • Comprehensive Validation</p>
+        </div>
+
+
+        <div class="summary">
+            <div class="stat-card info">
+                <div class="stat-label">Total Mappings</div>
+                <div class="stat-value">30</div>
+            </div>
+            <div class="stat-card high">
+                <div class="stat-label">High Confidence</div>
+                <div class="stat-value">28</div>
+                <div class="stat-label">93%</div>
+            </div>
+            <div class="stat-card medium">
+                <div class="stat-label">Medium Confidence</div>
+                <div class="stat-value">2</div>
+                <div class="stat-label">7%</div>
+            </div>
+            <div class="stat-card low">
+                <div class="stat-label">Low Confidence</div>
+                <div class="stat-value">0</div>
+                <div class="stat-label">0%</div>
+            </div>
+            <div class="stat-card low">
+                <div class="stat-label">Validation Status</div>
+                <div class="stat-value" style="font-size: 1.5em;">FAILED</div>
+                <div class="stat-label">66/68 Checks Passed</div>
+            </div>
+        </div>
+
+<div class="visualization"><html>
+<head><meta charset="utf-8" /></head>
+<body>
+    <div>                        <script type="text/javascript">window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>                <div id="mapping_graph" class="plotly-graph-div" style="height:600px; width:100%;"></div>            <script type="text/javascript">                                    window.PLOTLYENV=window.PLOTLYENV || {};                                    if (document.getElementById("mapping_graph")) {                    Plotly.newPlot(                        "mapping_graph",                        [{"link":{"color":["rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(40, 167, 69, 0.4)","rgba(255, 193, 7, 0.4)","rgba(255, 193, 7, 0.4)"],"source":[25,8,3,20,22,0,1,26,14,13,4,28,23,18,15,27,5,2,7,16,11,12,29,6,19,21,17,24,10,9],"target":[56,42,34,54,55,48,47,57,36,33,52,46,37,59,31,39,44,60,58,49,38,51,43,32,40,50,41,53,35,45],"value":[0.9949999999999999,0.9949999999999999,0.9949999999999999,0.975,0.975,0.975,0.955,0.955,0.955,0.955,0.9349999999999999,0.9349999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.8949999999999999,0.8949999999999999,0.8949999999999999,0.8949999999999999,0.875,0.875,0.875,0.855,0.835,0.8323592915192648,0.7949999999999999,0.7552961158827729]},"node":{"color":"lightblue","label":["products.product_category","order_items.order_id","products.is_active","products.product_description","orders.shipping_address","order_items.product_id","customers.state_code","customers.address_line1","orders.order_date","order_items.item_price","customers.customer_id","products.product_id","products.product_name","products.stock_quantity","orders.payment_method","customers.zip_code","orders.order_id","orders.order_status","customers.city_name","customers.country_name","customers.phone_number","customers.customer_status","orders.total_amount","customers.email_address","order_items.quantity","customers.customer_since","orders.customer_id","order_items.item_id","products.unit_price","customers.customer_name","customers.address_line2","clients.postal_code","clients.state","inventory.quantity_available","inventory.description","clients.client_id","purchases.payment_type","clients.email","inventory.inventory_id","purchase_line_items.line_item_id","clients.country","purchases.status","purchases.purchase_date","clients.client_full_name","purchase_line_items.inventory_id","inventory.price","purchase_line_items.unit_price","purchase_line_items.purchase_id","inventory.category","purchases.purchase_id","clients.account_status","inventory.item_name","purchases.delivery_address","purchase_line_items.qty","clients.phone","purchases.total_price","clients.registration_date","purchases.client_id","clients.street_address","clients.city","inventory.active_flag"],"line":{"color":"black","width":0.5},"pad":15,"thickness":20},"type":"sankey"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmapgl":[{"type":"heatmapgl","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"font":{"size":12},"title":{"text":"Column Mapping Flow (Source → Target)"},"height":600},                        {"responsive": true}                    )                };                            </script>        </div>
+</body>
+</html></div>
+<div class="visualization"><html>
+<head><meta charset="utf-8" /></head>
+<body>
+    <div>                            <div id="confidence_chart" class="plotly-graph-div" style="height:400px; width:100%;"></div>            <script type="text/javascript">                                    window.PLOTLYENV=window.PLOTLYENV || {};                                    if (document.getElementById("confidence_chart")) {                    Plotly.newPlot(                        "confidence_chart",                        [{"marker":{"color":"rgb(102, 126, 234)"},"nbinsx":20,"opacity":0.7,"x":[0.9949999999999999,0.9949999999999999,0.9949999999999999,0.975,0.975,0.975,0.955,0.955,0.955,0.955,0.9349999999999999,0.9349999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.9149999999999999,0.8949999999999999,0.8949999999999999,0.8949999999999999,0.8949999999999999,0.875,0.875,0.875,0.855,0.835,0.8323592915192648,0.7949999999999999,0.7552961158827729],"type":"histogram"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmapgl":[{"type":"heatmapgl","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"title":{"text":"Mapping Confidence Distribution"},"xaxis":{"title":{"text":"Confidence Score"}},"yaxis":{"title":{"text":"Number of Mappings"}},"height":400,"showlegend":false},                        {"responsive": true}                    )                };                            </script>        </div>
+</body>
+</html></div>
+<div class="visualization"><html>
+<head><meta charset="utf-8" /></head>
+<body>
+    <div>                            <div id="risk_chart" class="plotly-graph-div" style="height:400px; width:100%;"></div>            <script type="text/javascript">                                    window.PLOTLYENV=window.PLOTLYENV || {};                                    if (document.getElementById("risk_chart")) {                    Plotly.newPlot(                        "risk_chart",                        [{"hole":0.4,"labels":["Low","Medium","High"],"marker":{"colors":["#28a745","#ffc107","#dc3545"]},"values":[10,12,8],"type":"pie"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmapgl":[{"type":"heatmapgl","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"title":{"text":"Risk Level Distribution"},"height":400},                        {"responsive": true}                    )                };                            </script>        </div>
+</body>
+</html></div>
+
+        <div class="visualization">
+            <h2 class="section-title">Detailed Mapping Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Source Column</th>
+                        <th></th>
+                        <th>Target Column</th>
+                        <th>Confidence</th>
+                        <th>Risk</th>
+                        <th>Transform</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                <tr>
+                    <td>customers.customer_since</td>
+                    <td>→</td>
+                    <td>clients.registration_date</td>
+                    <td><span class="confidence-badge confidence-high">0.99</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.order_date</td>
+                    <td>→</td>
+                    <td>purchases.purchase_date</td>
+                    <td><span class="confidence-badge confidence-high">0.99</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.product_description</td>
+                    <td>→</td>
+                    <td>inventory.description</td>
+                    <td><span class="confidence-badge confidence-high">0.99</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.phone_number</td>
+                    <td>→</td>
+                    <td>clients.phone</td>
+                    <td><span class="confidence-badge confidence-high">0.97</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.total_amount</td>
+                    <td>→</td>
+                    <td>purchases.total_price</td>
+                    <td><span class="confidence-badge confidence-high">0.97</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.product_category</td>
+                    <td>→</td>
+                    <td>inventory.category</td>
+                    <td><span class="confidence-badge confidence-high">0.97</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>order_items.order_id</td>
+                    <td>→</td>
+                    <td>purchase_line_items.purchase_id</td>
+                    <td><span class="confidence-badge confidence-high">0.95</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.customer_id</td>
+                    <td>→</td>
+                    <td>purchases.client_id</td>
+                    <td><span class="confidence-badge confidence-high">0.95</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.payment_method</td>
+                    <td>→</td>
+                    <td>purchases.payment_type</td>
+                    <td><span class="confidence-badge confidence-high">0.95</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.stock_quantity</td>
+                    <td>→</td>
+                    <td>inventory.quantity_available</td>
+                    <td><span class="confidence-badge confidence-high">0.95</span></td>
+                    <td>LOW</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.shipping_address</td>
+                    <td>→</td>
+                    <td>purchases.delivery_address</td>
+                    <td><span class="confidence-badge confidence-high">0.93</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.unit_price</td>
+                    <td>→</td>
+                    <td>purchase_line_items.unit_price</td>
+                    <td><span class="confidence-badge confidence-high">0.93</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.email_address</td>
+                    <td>→</td>
+                    <td>clients.email</td>
+                    <td><span class="confidence-badge confidence-high">0.91</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.city_name</td>
+                    <td>→</td>
+                    <td>clients.city</td>
+                    <td><span class="confidence-badge confidence-high">0.91</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.zip_code</td>
+                    <td>→</td>
+                    <td>clients.postal_code</td>
+                    <td><span class="confidence-badge confidence-high">0.91</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>order_items.item_id</td>
+                    <td>→</td>
+                    <td>purchase_line_items.line_item_id</td>
+                    <td><span class="confidence-badge confidence-high">0.91</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>order_items.product_id</td>
+                    <td>→</td>
+                    <td>purchase_line_items.inventory_id</td>
+                    <td><span class="confidence-badge confidence-high">0.91</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.is_active</td>
+                    <td>→</td>
+                    <td>inventory.active_flag</td>
+                    <td><span class="confidence-badge confidence-high">0.91</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.address_line1</td>
+                    <td>→</td>
+                    <td>clients.street_address</td>
+                    <td><span class="confidence-badge confidence-high">0.89</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.order_id</td>
+                    <td>→</td>
+                    <td>purchases.purchase_id</td>
+                    <td><span class="confidence-badge confidence-high">0.89</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.product_id</td>
+                    <td>→</td>
+                    <td>inventory.inventory_id</td>
+                    <td><span class="confidence-badge confidence-high">0.89</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>products.product_name</td>
+                    <td>→</td>
+                    <td>inventory.item_name</td>
+                    <td><span class="confidence-badge confidence-high">0.89</span></td>
+                    <td>MEDIUM</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.customer_name</td>
+                    <td>→</td>
+                    <td>clients.client_full_name</td>
+                    <td><span class="confidence-badge confidence-high">0.88</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.state_code</td>
+                    <td>→</td>
+                    <td>clients.state</td>
+                    <td><span class="confidence-badge confidence-high">0.88</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.country_name</td>
+                    <td>→</td>
+                    <td>clients.country</td>
+                    <td><span class="confidence-badge confidence-high">0.88</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.customer_status</td>
+                    <td>→</td>
+                    <td>clients.account_status</td>
+                    <td><span class="confidence-badge confidence-high">0.85</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>orders.order_status</td>
+                    <td>→</td>
+                    <td>purchases.status</td>
+                    <td><span class="confidence-badge confidence-high">0.83</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>order_items.quantity</td>
+                    <td>→</td>
+                    <td>purchase_line_items.qty</td>
+                    <td><span class="confidence-badge confidence-high">0.83</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>customers.customer_id</td>
+                    <td>→</td>
+                    <td>clients.client_id</td>
+                    <td><span class="confidence-badge confidence-medium">0.79</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                <tr>
+                    <td>order_items.item_price</td>
+                    <td>→</td>
+                    <td>inventory.price</td>
+                    <td><span class="confidence-badge confidence-medium">0.76</span></td>
+                    <td>HIGH</td>
+                    <td>No</td>
+                </tr>
+            
+                </tbody>
+            </table>
+        </div>
+        
+
+        <div class="footer">
+            <p>Generated by AI-Powered Data Migration System</p>
+            <p>Report Date: 2026-02-07 14:45:53</p>
+        </div>
+    </div>
+</body>
+</html>

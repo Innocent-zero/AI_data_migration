@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "total_mappings": 30,
+    "average_risk_score": 6.382344592597963,
+    "critical_risk_count": 0,
+    "high_risk_count": 0,
+    "medium_risk_count": 0,
+    "low_risk_count": 30
+  },
+  "critical_mappings": [],
+  "high_risk_mappings": [],
+  "recommendations": [
+    "\u2713 Risk profile is acceptable for automated migration",
+    "Proceed with standard validation and monitoring"
+  ]
+}
